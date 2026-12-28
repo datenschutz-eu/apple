@@ -4,30 +4,96 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Farbi — Datenschutz</title>
+  <meta name="description" content="Farbi rechnet Farbnegative auf dem iPhone. Die Bilder bleiben auf dem Gerät.">
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.5; max-width: 40rem; margin: 2rem auto; padding: 0 1rem; color: #1d1d1f; }
-    h1 { font-size: 1.6rem; }
-    h2 { font-size: 1.1rem; margin-top: 1.6rem; }
+    :root {
+      --paper: #f4efe6;
+      --ink: #241c16;
+      --muted: #5e534a;
+      --line: #e3d8c8;
+      --orange: #e39a55;
+      --link: #8a4e16;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main {
+      max-width: 38rem;
+      margin: 0 auto;
+      padding: 3.4rem 1.35rem 4.2rem;
+    }
+    .spine { border-left: 3px solid var(--orange); padding-left: 1.15rem; }
+    .kicker {
+      margin: 0;
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #8a5a32;
+    }
+    h1 {
+      margin: 0.6rem 0 1rem;
+      font-size: clamp(1.85rem, 8vw, 3.05rem);
+      line-height: 1.02;
+      letter-spacing: -0.035em;
+      font-weight: 650;
+    }
+    .lead { margin: 0 0 2.1rem; font-size: 1.2rem; line-height: 1.45; }
+    section { margin: 0 0 1.35rem; }
+    h2 { margin: 0 0 0.28rem; font-size: 1rem; }
+    p { margin: 0; line-height: 1.55; }
+    footer {
+      margin-top: 2.3rem;
+      padding-top: 1.15rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+    }
+    footer p { margin: 0.35rem 0; }
+    a { color: var(--link); }
+    .en { margin-top: 1.5rem; }
+    .en h2 { font-size: 0.95rem; }
   </style>
 </head>
 <body>
-  <h1>Datenschutz für Farbi</h1>
-  <p>Stand: 28. Dezember 2026. Programmversion 1.1.0.</p>
-  <p>Farbi ist eine App von Christian Kagerhuber. Sie rechnet Farbnegative auf dem iPhone um. Die App läuft nur lokal.</p>
+  <main>
+    <div class="spine">
+      <p class="kicker">Farbi</p>
+      <h1>Deine Bilder<br>bleiben auf dem<br>iPhone.</h1>
+      <p class="lead">Farbi macht aus dem Foto eines Farbnegativs ein Positiv. Die Rechnung passiert auf dem Gerät.</p>
+    </div>
 
-  <h2>Welche Daten die App berührt</h2>
-  <p>Ein Bild, das du auswählst oder aus der Zwischenablage einfügst, bleibt auf dem Gerät. Farbi rechnet es dort um. Wenn du das Ergebnis speicherst, schreibt Farbi es in deine Mediathek. Wenn du es kopierst, legt Farbi es in die Zwischenablage.</p>
-  <p>Farbi schickt diese Bilder nicht an Christian Kagerhuber und nicht an einen Server. Es gibt kein Konto, keine Werbung, keine Analyse und kein Tracking.</p>
+    <section>
+      <h2>Auf dem Gerät</h2>
+      <p>Ein Bild, das du auswählst oder aus der Zwischenablage einsetzt, verlässt das iPhone nicht. Farbi schickt es nicht an Christian Kagerhuber und nicht an einen Server.</p>
+    </section>
 
-  <h2>Was nicht erfasst wird</h2>
-  <p>Es werden keine Daten an den Anbieter übermittelt. Es werden keine Daten verkauft und nicht mit anderen geteilt.</p>
+    <section>
+      <h2>Nur wenn du es weitergibst</h2>
+      <p>Sichern legt das Positiv in deine Mediathek. Kopieren legt es in die Zwischenablage. Teilen öffnet das Senden-Menü des iPhone. Erst dort entscheidest du, wohin das Bild geht.</p>
+    </section>
 
-  <h2>Kontakt</h2>
-  <p>Christian Kagerhuber<br>
-  <a href="mailto:bild.karat-7k@icloud.com">bild.karat-7k@icloud.com</a></p>
-  <p><a href="index.html">Support und Impressum</a></p>
+    <section>
+      <h2>Mehrere Bilder</h2>
+      <p>Die Batchverarbeitung rechnet jedes Foto für sich auf dem Gerät und sichert die Positive in deine Mediathek. Auch dabei wird nichts von selbst verschickt.</p>
+    </section>
 
-  <h2>Privacy</h2>
-  <p>Farbi runs only on your iPhone. Photos you pick or paste are converted on the device. Saving writes the result into your photo library. Copying puts it on the pasteboard. Nothing is sent to the developer or to a server. There is no account, no advertising, no analytics, and no tracking. Contact: <a href="mailto:bild.karat-7k@icloud.com">bild.karat-7k@icloud.com</a>.</p>
+    <section>
+      <h2>Was es nicht gibt</h2>
+      <p>Kein Konto. Keine Werbung. Keine Auswertung. Kein Tracking. Es werden keine Daten verkauft und keine Daten weitergegeben.</p>
+    </section>
+
+    <footer>
+      <p>Christian Kagerhuber<br>
+      <a href="mailto:bild.karat-7k@icloud.com">bild.karat-7k@icloud.com</a></p>
+      <p><a href="index.html">Support und Impressum</a></p>
+      <div class="en">
+        <h2>Privacy</h2>
+        <p>Farbi turns a photo of a color negative into a positive on your iPhone. Pictures you pick or paste stay on the device. They are not sent to the developer or to a server. Save puts the result in your photo library. Copy puts it on the pasteboard. Share opens the iPhone share sheet, and you choose where it goes. Batch processing does the same on the device and saves the results to your library. There is no account, no advertising, no analytics, and no tracking. Nothing is sold or shared.</p>
+      </div>
+    </footer>
+  </main>
 </body>
 </html>
