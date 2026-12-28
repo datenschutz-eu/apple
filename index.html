@@ -5,33 +5,72 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Farbi — Support</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.5; max-width: 40rem; margin: 2rem auto; padding: 0 1rem; color: #1d1d1f; }
-    h1 { font-size: 1.6rem; }
-    h2 { font-size: 1.15rem; margin-top: 1.8rem; }
-    a { color: #06c; }
+    :root {
+      --paper: #f4efe6;
+      --ink: #241c16;
+      --muted: #5e534a;
+      --line: #e3d8c8;
+      --orange: #e39a55;
+      --link: #8a4e16;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main {
+      max-width: 38rem;
+      margin: 0 auto;
+      padding: 3.4rem 1.35rem 4.2rem;
+    }
+    .spine { border-left: 3px solid var(--orange); padding-left: 1.15rem; }
+    .kicker {
+      margin: 0;
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #8a5a32;
+    }
+    h1 {
+      margin: 0.55rem 0 0.8rem;
+      font-size: clamp(2.2rem, 7vw, 3rem);
+      line-height: 1.02;
+      letter-spacing: -0.035em;
+      font-weight: 650;
+    }
+    h2 { margin: 1.8rem 0 0.4rem; font-size: 1.05rem; }
+    p { margin: 0.45rem 0; line-height: 1.55; }
+    a { color: var(--link); }
+    .muted { color: var(--muted); }
   </style>
 </head>
 <body>
-  <h1>Farbi</h1>
-  <p>Support für die iPhone-App Farbi. Programmversion 1.1.0.</p>
-  <p>Farbi macht aus dem Foto eines Farbnegativs ein normales Bild. Gedacht ist das auch für alte Filme, von denen nie ein Abzug gemacht wurde, zum Beispiel Dokumentationsstreifen aus dem Segelflug. Die App läuft nur auf dem iPhone. Bilder verlassen das Gerät nicht.</p>
+  <main>
+    <div class="spine">
+      <p class="kicker">Support</p>
+      <h1>Farbi</h1>
+      <p>Farbi macht aus dem Foto eines Farbnegativs ein normales Bild. Gedacht ist das auch für alte Filme, von denen nie ein Abzug gemacht wurde, zum Beispiel Dokumentationsstreifen aus dem Segelflug. Die App läuft nur auf dem iPhone.</p>
+    </div>
 
-  <h2>So wird ein Negativ zum Bild</h2>
-  <p>Leg das Negativ auf eine gleichmäßige Lichtquelle und fotografiere es. Ein Stück vom orangen Rand im Bild macht die Farbe genauer. Mit „Rand antippen“ setzt du den Punkt auf eine Ecke dieses Rands. Helligkeit, Kontrast und Wärme stellst du selbst ein. „Mehrere Fotos“ rechnet bis zu 40 Bilder mit denselben Reglern. Sichern legt das Positiv in Fotos, Kopieren legt es in die Zwischenablage.</p>
+    <h2>So wird ein Negativ zum Bild</h2>
+    <p>Leg das Negativ auf eine gleichmäßige Lichtquelle und fotografiere es. Ein Stück vom orangen Rand im Bild macht die Farbe genauer. Bei einem einzelnen Foto setzt „Rand antippen“ den Punkt auf eine Ecke dieses Rands. Helligkeit, Kontrast und Wärme stellst du selbst ein. Sichern legt das Positiv in Fotos, Kopieren in die Zwischenablage, Teilen öffnet das Senden-Menü. „Batchverarbeitung“ nimmt mehrere Fotos, sucht in jedem den Rand selbst und sichert die Positive.</p>
 
-  <h2>Hilfe</h2>
-  <p>Fragen zur App: <a href="mailto:bild.karat-7k@icloud.com">bild.karat-7k@icloud.com</a></p>
-  <p><a href="datenschutz.html">Datenschutz</a></p>
+    <h2>Hilfe</h2>
+    <p>Fragen zur App: <a href="mailto:bild.karat-7k@icloud.com">bild.karat-7k@icloud.com</a></p>
+    <p><a href="datenschutz.html">Datenschutz</a></p>
 
-  <h2>Impressum</h2>
-  <p>Christian Kagerhuber<br>
-  Farbi, Version 1.1.0<br>
-  Kontakt: <a href="mailto:bild.karat-7k@icloud.com">bild.karat-7k@icloud.com</a></p>
-  <p>Farbi wird von einer Privatperson angeboten. Es gibt kein Ladenlokal und keinen separaten Geschäftssitz, der hier anzugeben wäre.</p>
+    <h2>Impressum</h2>
+    <p>Christian Kagerhuber<br>
+    Farbi, Version 1.2.0<br>
+    Kontakt: <a href="mailto:bild.karat-7k@icloud.com">bild.karat-7k@icloud.com</a></p>
+    <p>Farbi wird von einer Privatperson angeboten. Es gibt kein Ladenlokal und keinen separaten Geschäftssitz, der hier anzugeben wäre.</p>
 
-  <h2>English</h2>
-  <p>Farbi turns a photo of a color negative into a normal picture, including old films that were never printed. Version 1.1.0. The app runs only on the iPhone. Nothing is sent to a server. Place the negative on an even light source. A piece of the orange rebate makes the color more accurate. You can sample a corner of that rebate, adjust brightness, contrast, and warmth, and run up to 40 photos with the same sliders.</p>
-  <p>Questions: <a href="mailto:bild.karat-7k@icloud.com">bild.karat-7k@icloud.com</a>. <a href="datenschutz.html">Privacy policy</a>.</p>
-  <p>Provider: Christian Kagerhuber, a private individual. There is no shop address to list.</p>
+    <h2>English</h2>
+    <p>Farbi turns a photo of a color negative into a normal picture, including old films that were never printed. Version 1.2.0. The app runs only on the iPhone. Place the negative on an even light source. A piece of the orange rebate makes the color more accurate. On a single photo you can sample a corner of that rebate and adjust brightness, contrast, and warmth. Save puts the result in Photos, copy puts it on the pasteboard, and share opens the iPhone share sheet. Batch processing takes several photos, finds the rebate on each one, and saves the positives.</p>
+    <p>Questions: <a href="mailto:bild.karat-7k@icloud.com">bild.karat-7k@icloud.com</a>. <a href="datenschutz.html">Privacy policy</a>.</p>
+    <p class="muted">Provider: Christian Kagerhuber, a private individual. There is no shop address to list.</p>
+  </main>
 </body>
 </html>
